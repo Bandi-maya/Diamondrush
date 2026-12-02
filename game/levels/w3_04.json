@@ -1,0 +1,23 @@
+{
+  "name": "Armory Locks",
+  "subtitle": "Greywald Keep IV",
+  "world": 3,
+  "quota": 11,
+  "par_seconds": 170,
+  "hint": "Silver keys open silver doors, gold keys gold ones. The armory vault can wait - open the doors in the right order or you will be locked in.",
+  "map": [
+    "###############",
+    "#P..j#.d..d..d#",
+    "#....J.......k#",
+    "#.d..#d.##..d.#",
+    "###J######K####",
+    "#r.H.#d...d...#",
+    "#....#..C..j..#",
+    "#.d..#.j...o..#",
+    "############J##",
+    "#d...d.....d.X#",
+    "###############"
+  ],
+  "solution": "DRDRRUUDRRRDUURRRRRRRDDLLLDDDLLLLDDRRRRRRDDDLLLLLLLLLLLRRRRRRRRRRRR",
+  "solution_all": "DRDRRUUDRRRDUURRRRRRRDDLLLDDDLLLLDDRRRRRRDDDLLLLLLLLLLLRRRRRRRRRRRUULULUUUULLLLLLLDDDDLLRRUURURRRRRRDDDDDRRDDR"
+}

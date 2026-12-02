@@ -1,0 +1,25 @@
+{
+  "name": "Gallery of Spears",
+  "subtitle": "Verdant Sanctum IV",
+  "world": 1,
+  "quota": 6,
+  "par_seconds": 120,
+  "hint": "Spikes rise and fall in rhythm. Watch the pattern, then dash.",
+  "map": [
+    "#############",
+    "#P.^^^^...d.#",
+    "#.#####v###.#",
+    "#.d...v.v...#",
+    "#.####.#.####",
+    "#..^v^.#..d.#",
+    "####.###.##.#",
+    "#d.v.C.^...d#",
+    "#.###########",
+    "#..^.^.v.v.d#",
+    "##########.##",
+    "#S.d.......X#",
+    "#############"
+  ],
+  "solution": "DDRRRRURRUURRRRDDLUUUULLDDRRRDDDLLLLLLLLLLDDRRULUUURRRRRRRRRLDDR",
+  "solution_all": "DDRURRRRRUURRRRDDLUUUULLDDRRRDDDLLLLLLLLLLDDDDDDDDRRRRRRRRRRLDDLLLLLLLLLRRRRRRRRRR"
+}

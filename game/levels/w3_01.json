@@ -1,0 +1,22 @@
+{
+  "name": "The Portcullis",
+  "subtitle": "Greywald Keep I",
+  "world": 3,
+  "quota": 8,
+  "par_seconds": 120,
+  "hint": "A plate holds its gates open only while something rests on it. Roll the boulder onto it and the portcullis stays up.",
+  "map": [
+    "###############",
+    "#P.d.%..o._#.d#",
+    "#.###.#.####=##",
+    "#.#d..#.#d....#",
+    "#.#.###.#.###.#",
+    "#...#d..#...#.#",
+    "###.#.#####.#.#",
+    "#d....C.....#.#",
+    "#.#########.#=#",
+    "#..d..h..d..#X#",
+    "###############"
+  ],
+  "solution": "RRRRDDLLDDDDLLDDRRRRRRRRRRUUUULLUUDDRRDDLLLLLLUURRUUUURRLLDDDDLLDDRRRRRRUULLUURRRUURLDDRDDDDDD"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Icicle Gallery",
+  "subtitle": "Frostfang Caves II",
+  "world": 2,
+  "quota": 6,
+  "par_seconds": 120,
+  "hint": "Icicles drop and retract in rhythm. Frost serpents patrol the halls.",
+  "map": [
+    "#############",
+    "#P..^v^...d.#",
+    "#.#######.#.#",
+    "#.s.d...#.#.#",
+    "#.#####.#.#.#",
+    "#.d.v^v.#.d.#",
+    "###.#########",
+    "#C..o.%.o..H#",
+    "#.#####%###.#",
+    "#d.......d.X#",
+    "#############"
+  ],
+  "solution": "DDDDRRDDLLDDRRRRRRRRLLUURLLLLLUURUURUUURRUULLLRRRDDDDDDDDDLLUUULLLLUUUURRUURUUURUUURRRRRLDDDDRULUUUULLLLUUULLLLDDDDRRDDRRRRDDRRRR"
+}

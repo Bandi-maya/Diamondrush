@@ -1,0 +1,10 @@
+keystore/
+*.keystore
+*.jks
+release.properties
+builds/
+work/
+game/.godot/
+game/android/
+*.apk
+*.aab

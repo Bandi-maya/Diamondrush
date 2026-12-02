@@ -1,0 +1,23 @@
+{
+  "name": "Avalanche Chute",
+  "subtitle": "Frostfang Caves IV",
+  "world": 2,
+  "quota": 4,
+  "par_seconds": 150,
+  "hint": "Fill the crevasses with ice, then weigh down the plate.",
+  "map": [
+    "#############",
+    "#P..o.O.....#",
+    "#.#####.###.#",
+    "#..._...=.d.#",
+    "#.###.###.#.#",
+    "#d.o..~~..d.#",
+    "####.####.###",
+    "#..C..O.o...#",
+    "#.#####.###.#",
+    "#d.r.......X#",
+    "#############"
+  ],
+  "solution": "DDDDUURRRRDDRRRRRLUURRUULLLLDDLLDDLDDLLLDDRRRRRRRRRR",
+  "solution_all": "DDDDUURRRRDDRRRRRLUURRUULLLLDDLLDDLDDLLLDDRRRRRRRRRR"
+}

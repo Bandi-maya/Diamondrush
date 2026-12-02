@@ -1,0 +1,29 @@
+{
+  "name": "Heart of the Sanctum",
+  "subtitle": "Verdant Sanctum X",
+  "world": 1,
+  "quota": 8,
+  "par_seconds": 260,
+  "hint": "Everything you have learned, all at once. Use checkpoints wisely.",
+  "map": [
+    "###############",
+    "#P...%..o..%.d#",
+    "#.###%#.%#.%#.#",
+    "#.#d...#_#...k#",
+    "#.###=###.#####",
+    "#d..o....v^v.d#",
+    "#.#.%.#######.#",
+    "#.#s....C..d..#",
+    "#.#######.#####",
+    "#....~~.....>.#",
+    "####O####.###.#",
+    "#d.o..%...K...#",
+    "#.#####.#####.#",
+    "#...d.s.....H.#",
+    "#####.#####.###",
+    "#S...%o...d..X#",
+    "###############"
+  ],
+  "solution": "DDDDUUUURRRRDDLLRRUURRRRRRRRLLLLLLLLLLLLDDDDDDDDRRRRRRRRUURRRRUUDDLLLLDDDDLLDLDRRRRDDLRUURLUUDLLULLLLLLLLLLUUDDRRRRDDUURRRRRRDDRR",
+  "solution_all": "DDDDUUUURRRRDDLLRRUURRRRRRRRLLLLLLLLLLLLDDDDDDDDRRRRRRRRUURRRRUUDDLLLLDDDDLLDLDRRRRDDLRUURLUUDLLULLLLLLLLLLUUDDRRRRDDLLLLRRRRUURRRRRRDDRR"
+}

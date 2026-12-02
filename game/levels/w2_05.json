@@ -1,0 +1,25 @@
+{
+  "name": "Frostfang Heart",
+  "subtitle": "Frostfang Caves V",
+  "world": 2,
+  "quota": 7,
+  "par_seconds": 240,
+  "hint": "The deepest cave. Frost breath, icicles, serpents and locks guard the way.",
+  "map": [
+    "###############",
+    "#P..%..o..%..k#",
+    "#.###%###%###.#",
+    "#.#d..>...#d#.#",
+    "#.#.#######.#.#",
+    "#.....s.....#.#",
+    "#####.###.###.#",
+    "#d.^v.C.v^...d#",
+    "#.#####K#####.#",
+    "#..o..%d%..o..#",
+    "######.#.######",
+    "#r....d.d....X#",
+    "###############"
+  ],
+  "solution": "RRRRDDLLDDRRDDDLUUULLLRUUUURUUURRUURRRRRRUUDDLLDLLLDRRRRUUUUUULLLRRRDDDDDDLLLLDLLDDDLDDRRRRRRR",
+  "solution_all": "DDDDRRUUDDRRDDDLUUULLLDDDDDUURRRRUURRRRRRUUDDLLDLLLDRRRRUUUUUUDDDDDDLLLUUUULDDDLLDDDLDDRRLLLLLLLRRRRRRRRRRRR"
+}

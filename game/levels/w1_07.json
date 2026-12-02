@@ -1,0 +1,27 @@
+{
+  "name": "Crumbling Hall",
+  "subtitle": "Verdant Sanctum VII",
+  "world": 1,
+  "quota": 6,
+  "par_seconds": 150,
+  "hint": "Cracked floor collapses after you cross it. Push a boulder into a pit to fill it.",
+  "map": [
+    "#############",
+    "#P..~~~..d..#",
+    "#.###.#####.#",
+    "#..o.O..d...#",
+    "####.######.#",
+    "#d.~.~.~..d.#",
+    "#.#########.#",
+    "#..o..OO..C.#",
+    "#.########..#",
+    "#d.......o..#",
+    "########O####",
+    "#..d..~~~..d#",
+    "#########.#.#",
+    "#S........#X#",
+    "#############"
+  ],
+  "solution": "RRRRRRRRRRDDDDLRUULLLRRRDDDDDDLLLLLLLLLLUUUUDDDDRRRRRRRDDRRRDD",
+  "solution_all": "RRRRRRRRRRDDDDLRUULLLRRRDDDDDDLLLLLLLLLLUUUUDDDDRRRRRRRDDRRRLLDDLLLLLLLLRRRRRRRRUURRDD"
+}

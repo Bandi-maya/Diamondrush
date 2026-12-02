@@ -1,0 +1,24 @@
+{
+  "name": "Glacier Locks",
+  "subtitle": "Frostfang Caves III",
+  "world": 2,
+  "quota": 5,
+  "par_seconds": 150,
+  "hint": "Gold key, gold door. Silver key, silver door. Mind the order.",
+  "map": [
+    "#############",
+    "#P...%...k..#",
+    "#.###o###.#.#",
+    "#.#d.%.d#.#.#",
+    "#.#.###.#.#.#",
+    "#.#.....#.#.#",
+    "#.###K###.#.#",
+    "#..d..s...#.#",
+    "#########.#.#",
+    "#j.%o%.d..#.#",
+    "#.#######.#J#",
+    "#d.......C#X#",
+    "#############"
+  ],
+  "solution": "DDDDDDRRLLUUUUUURRRRRRRRDDDDDDDDLLRRDDLLLLLLLLRRRRRRRRUUUULLLLUUULLUURRRRLLUURRRRDDDDDDDDDDLLLLLLLLUUDDRRRRRRRRDDDDUUUUUUUUUURRDDDDDDDDDDD"
+}

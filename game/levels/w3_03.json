@@ -1,0 +1,24 @@
+{
+  "name": "Spider Cellars",
+  "subtitle": "Greywald Keep III",
+  "world": 3,
+  "quota": 8,
+  "par_seconds": 150,
+  "hint": "Cellar spiders walk until blocked, then turn clockwise. Learn their loop - or drop a boulder on one.",
+  "map": [
+    "###############",
+    "#P..%...o...d.#",
+    "#.#.#.#%#.###.#",
+    "#.#d#.#.#.#d..#",
+    "#.#.#.#a....#.#",
+    "#...#.......#.#",
+    "###.###.###.#.#",
+    "#d....C.#d..a.#",
+    "#.#####.#.#####",
+    "#..d.......h.d#",
+    "#.###########.#",
+    "#d...........X#",
+    "###############"
+  ],
+  "solution": "RRDDDDDDLLDDDDUURRRRRRRRUUDDRRRRLLLLLLUUUUURRRRURRUULLLLDDDDLLDDDDRRRRRRDD"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Two Bells",
+  "subtitle": "Greywald Keep II",
+  "world": 3,
+  "quota": 7,
+  "par_seconds": 150,
+  "hint": "Bronze plates lift bronze gates, iron plates lift iron ones. Step off a plate straight into its gate and it cannot close on you - but it will close behind you.",
+  "map": [
+    "###############",
+    "#P..d..%...d..#",
+    "#.#####.#####.#",
+    "#.#d..._=.o..:#",
+    "#.#.#####.#####",
+    "#...#d..#..d.r#",
+    "###.#.#.#####.#",
+    "#d..C.#.......#",
+    "#.#####.#####|#",
+    "#..d..h.#....X#",
+    "###############"
+  ],
+  "solution": "RRRRRRRRRRLLLLDDLLLLDDDDLLDDRRRRRRUUUULLRRDDRRRRRRUULLLLUURRRLLLDDRRRRDDDD",
+  "solution_all": "RRRRRRRRRRLLLLDDLLLLDDDDLLDDRRRRRRUUUULLRRDDRRRRRRUULLLLUURRRLLLDDRRRRDDDD"
+}

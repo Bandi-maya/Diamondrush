@@ -1,0 +1,25 @@
+{
+  "name": "Throne of Iron",
+  "subtitle": "Greywald Keep VI - Finale",
+  "world": 3,
+  "quota": 9,
+  "par_seconds": 300,
+  "hint": "The keep's heart. Hold the right gates with the right weight, read the spiders, and claim the throne's treasure.",
+  "map": [
+    "#################",
+    "#P..%.o..k.:#.d.#",
+    "#.#####.#####|#.#",
+    "#.#d..=.d.#d..#.#",
+    "#.#.#####.#.#.#.#",
+    "#...#.a...#.#...#",
+    "###.#.###.#.###.#",
+    "#d..#..._.#..C..#",
+    "#.###.###.###.#.#",
+    "#..o..%....d..#d#",
+    "#.#######.#####.#",
+    "#d..d.....K..H..#",
+    "#.###########.###",
+    "#...r...d.....=X#",
+    "#################"
+  ]
+}

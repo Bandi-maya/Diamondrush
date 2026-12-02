@@ -1,0 +1,26 @@
+{
+  "name": "Collapsed Chapel",
+  "subtitle": "Greywald Keep V",
+  "world": 3,
+  "quota": 9,
+  "par_seconds": 200,
+  "hint": "Rubble seals the crypt. A boulder dropped from above smashes it - and keeps falling, so mind where it lands.",
+  "map": [
+    "###############",
+    "#P..d.o...o.d.#",
+    "#.####%###%##.#",
+    "#.#d.......d#.#",
+    "#.####.###.##.#",
+    "######x###x####",
+    "#d...........d#",
+    "######O###O####",
+    "#d...#.d.#...d#",
+    "#.##.#.#.#.##.#",
+    "#..d.C......d.#",
+    "#.###########.#",
+    "#H.r.........X#",
+    "###############"
+  ],
+  "solution": "RRRRRDDLLLRRRRRRRRLUDRULUURRLLDDDDDRRRLLLDDRRRDDLLLLLUULLDDLLLRRRRRRRRRRDD",
+  "solution_all": "RRRRRDDLLLRRRRRRRRLUDRULUURRLLDDDDDRRRLLLDDRRRDDLLLLLUULLDDLLLLLDDRRRRRRRRRRRR"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Serpent Walk",
+  "subtitle": "Verdant Sanctum III",
+  "world": 1,
+  "quota": 6,
+  "par_seconds": 120,
+  "hint": "Snakes slither back and forth. Drop a boulder on one to clear the way.",
+  "map": [
+    "#############",
+    "#P..%o%..d..#",
+    "#.###%####%.#",
+    "#..d...s....#",
+    "#########.#.#",
+    "#d..o.%.....#",
+    "#.###.#####.#",
+    "#..s.....d..#",
+    "######.######",
+    "#d...C....%d#",
+    "#.########o.#",
+    "#....s....%.#",
+    "#.#########X#",
+    "#...d.......#",
+    "#############"
+  ],
+  "solution": "DDRRRRRRRRRUULRDDRDDDDLLLLLDDLLLLLDDDDRRRLLLUUUURRRRRRRRRRDDD"
+}

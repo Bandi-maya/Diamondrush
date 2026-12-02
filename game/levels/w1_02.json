@@ -1,0 +1,24 @@
+{
+  "name": "The Golden Lock",
+  "subtitle": "Verdant Sanctum II",
+  "world": 1,
+  "quota": 6,
+  "par_seconds": 120,
+  "hint": "Gold keys open gold doors. Boulders roll off other boulders.",
+  "map": [
+    "#############",
+    "#P....%...k.#",
+    "#.###o%o###.#",
+    "#.#d.ooo.d#.#",
+    "#.#%.%%%.%#.#",
+    "#.#d.....d#.#",
+    "#.####K####.#",
+    "#....%.%....#",
+    "##o#.%d%.#o##",
+    "#d%#.%%%.#%d#",
+    "#..#..C..#..#",
+    "#..........X#",
+    "#############"
+  ],
+  "solution": "DDDDDDRRRDRRRDRDDRRUURULUULLDDLLDLLDLLUULURUURRRRRRRRRUUUUUULRDDDDDDLLLLLUUULLLUURDDRRRRRLLLDDRRRRDDDRD"
+}

@@ -1,0 +1,66 @@
+{
+  "worlds": [
+    {
+      "accent": "#86a845",
+      "achievement": "world1",
+      "blurb": "Moss-choked ruins where brush holds back the boulders.",
+      "coming_soon": [],
+      "id": 1,
+      "levels": [
+        "w1_00",
+        "w1_01",
+        "w1_02",
+        "w1_03",
+        "w1_04",
+        "w1_05",
+        "w1_06",
+        "w1_07",
+        "w1_08",
+        "w1_09",
+        "w1_10"
+      ],
+      "music": "jungle",
+      "name": "Verdant Sanctum",
+      "region": "Jungle temples",
+      "theme": "jungle"
+    },
+    {
+      "accent": "#8fe3ff",
+      "achievement": "world2",
+      "blurb": "Glacier halls under the monastery, where the floor itself slides.",
+      "coming_soon": [],
+      "id": 2,
+      "levels": [
+        "w2_01",
+        "w2_02",
+        "w2_03",
+        "w2_04",
+        "w2_05"
+      ],
+      "music": "frost",
+      "name": "Frostfang Caves",
+      "region": "Frozen monastery",
+      "theme": "frost"
+    },
+    {
+      "accent": "#c9a35a",
+      "achievement": "world3",
+      "blurb": "A mountain keep of portcullises, iron locks and cellar spiders.",
+      "coming_soon": [
+        "w3_06"
+      ],
+      "id": 3,
+      "levels": [
+        "w3_01",
+        "w3_02",
+        "w3_03",
+        "w3_04",
+        "w3_05"
+      ],
+      "music": "castle",
+      "name": "Greywald Keep",
+      "region": "Highland castle",
+      "theme": "castle"
+    }
+  ]
+}

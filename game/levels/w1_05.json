@@ -1,0 +1,27 @@
+{
+  "name": "Ember Shrine",
+  "subtitle": "Verdant Sanctum V",
+  "world": 1,
+  "quota": 6,
+  "par_seconds": 150,
+  "hint": "Fire statues breathe flame on a beat. A boulder in the way blocks the flame.",
+  "map": [
+    "#############",
+    "#P...%....d.#",
+    "#.##>...d.#.#",
+    "#.#########.#",
+    "#..d....o...#",
+    "####>..%%%.##",
+    "#.d.....d...#",
+    "#.###########",
+    "#..C..d.....#",
+    "#########W#.#",
+    "#S........#.#",
+    "#.#.d.o.%.#.#",
+    "#.....#.#...#",
+    "##########X##",
+    "#############"
+  ],
+  "solution": "DDDRRRRRRDRDLLLLLLLDDRRRRRRRRRRDDDDLUUULULLLLLRRRRRDRRUUUULLLLLLLLLLUURRRRRRRRRUURUUULRDDDLDDLLLLLLLLLDDRRRRRRRRRRDDDDLD",
+  "solution_all": "DDDRRRRRRDDRLLLLLLLDDRRRRRLLLLLUURRRRRRUURRRRUUULLDLURRRDDDLDLLDLLLLLLLDDRRRRRRRRRRDDDDLULULLULLLLLLDDRRRRURRRRDRD"
+}

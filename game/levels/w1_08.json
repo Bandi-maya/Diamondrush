@@ -1,0 +1,27 @@
+{
+  "name": "Twin Keys",
+  "subtitle": "Verdant Sanctum VIII",
+  "world": 1,
+  "quota": 7,
+  "par_seconds": 180,
+  "hint": "Silver keys open silver doors. You may need both colours.",
+  "map": [
+    "###############",
+    "#P..%..d..%..j#",
+    "#.###o###o###.#",
+    "#.#d.%.d.%.d#.#",
+    "#.#####J#####.#",
+    "#.....%.%.....#",
+    "###.##d.d##.###",
+    "#k..##o.o##..d#",
+    "#.###%%.%%###.#",
+    "#..s...C......#",
+    "#######K#######",
+    "#d...%...%...d#",
+    "#.###.###.###.#",
+    "#..r.........X#",
+    "###############"
+  ],
+  "solution": "RRRRRRRRRRRRDDDDLLLLLDLLURUUULLLLRRRRRRRRLLUURRRRDDDDLLDDRRLLUULLLLLLLLDDLLDDRRURURURUDRDDDRRDDRRRR",
+  "solution_all": "RRRRRRRRRRRRDDDDLLLLLDLLURUUULLLLRRRRRRRRLLUURRRRDDDDLLDDRRLLUULLLDLLULLLDDLLDDDRRRRURDRDDDLLDDLLRRRRRRRRRR"
+}

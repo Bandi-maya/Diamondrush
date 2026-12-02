@@ -1,0 +1,24 @@
+{
+  "name": "Frozen Threshold",
+  "subtitle": "Frostfang Caves I",
+  "world": 2,
+  "quota": 8,
+  "par_seconds": 100,
+  "hint": "Ice blocks fall just like temple boulders. Snowdrifts hold them up.",
+  "map": [
+    "#############",
+    "#P..%%%..d..#",
+    "#.#o#o#o#.#.#",
+    "#.#%#%#%#.#.#",
+    "#.d.d.d.d...#",
+    "######.######",
+    "#d..o...o..d#",
+    "#.#%%%.%%%#.#",
+    "#..d.....d..#",
+    "#####C#####.#",
+    "#X.........r#",
+    "#############"
+  ],
+  "solution": "DDDRRRRRRRRUUUDDDLLLDDDDLLLUULLDDRRRRRRRRRRDDLLLLLLLLLL",
+  "solution_all": "DDDRRRRRRRRUUUDDDLLLDDDDLLLUULLDDRRRRRRRRRRDDLLLLLLLLLL"
+}

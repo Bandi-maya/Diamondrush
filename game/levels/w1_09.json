@@ -1,0 +1,25 @@
+{
+  "name": "Avalanche Stair",
+  "subtitle": "Verdant Sanctum IX",
+  "world": 1,
+  "quota": 8,
+  "par_seconds": 200,
+  "hint": "Each step down the stair sets more stone in motion. Plan your path before you cut.",
+  "map": [
+    "#############",
+    "#P.%oo.....d#",
+    "#.%%%%o.###.#",
+    "#..d.%%o..#.#",
+    "##.#..%%o.#.#",
+    "#d.##..%%od.#",
+    "#..o##..%%..#",
+    "#.d%d##.C%..#",
+    "#.%%%.##....#",
+    "#.ooo..##..d#",
+    "#.%%%%..##..#",
+    "#d.......#.##",
+    "#.d..o.d.#.X#",
+    "#############"
+  ],
+  "solution": "DDRRLDDLDDRRRDLLLDDDDRRRRURRDLUULUULLUULUUURRRURURRRRRDDDDDDDDDLDDR"
+}

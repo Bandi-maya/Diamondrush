@@ -1,0 +1,22 @@
+{
+  "name": "Overgrown Gate",
+  "subtitle": "Tutorial",
+  "world": 1,
+  "quota": 4,
+  "par_seconds": 60,
+  "hint": "Walk into brush to clear it. Collect 4 diamonds to open the gate. Brush holds boulders up: clear it, then step aside!",
+  "map": [
+    "#############",
+    "#P..%%..d...#",
+    "###########.#",
+    "#d.......o..#",
+    "#.###.#######",
+    "#....%...d..#",
+    "###########.#",
+    "#.d..C......#",
+    "#.###########",
+    "#...d..h..dX#",
+    "#############"
+  ],
+  "solution": "RRRRRRRRRRDDLLLLLLLLLLDDRRRRRRRRRRDDLLLLLLLLLLDDRRRRRRRRRR"
+}

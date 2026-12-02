@@ -1,0 +1,25 @@
+{
+  "name": "Weight of Stone",
+  "subtitle": "Verdant Sanctum VI",
+  "world": 1,
+  "quota": 6,
+  "par_seconds": 150,
+  "hint": "Pressure plates open the iron gates while something heavy rests on them.",
+  "map": [
+    "#############",
+    "#P..d...o...#",
+    "#.#####.%##.#",
+    "#..d....._..#",
+    "######=######",
+    "#d..o......d#",
+    "#.###.%.###.#",
+    "#..d#._.#d..#",
+    "###.##=##.###",
+    "#C.......d..#",
+    "#.#########.#",
+    "#..r.......X#",
+    "#############"
+  ],
+  "solution": "RRRLLLDDRRRRRRRUDLDRLLDDRRRRRDDLLDDLLLLLLUUDDRRRRRRRRDD",
+  "solution_all": "RRRLLLDDRRRRRRRUDLDRLLDDRRRRRDDLLDDLLLLLLUUDDLLDDRRRRRRRRRR"
+}
