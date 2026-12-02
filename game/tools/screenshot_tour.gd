@@ -63,8 +63,8 @@ func _run() -> void:
 		return
 	# demo progress so the menus show something
 	var ids := LevelData.all_ids()
-	GameState.data.progress.unlocked = ids.slice(0, 15)
-	for id in ids.slice(0, 13):
+	GameState.data.progress.unlocked = ids.slice(0, 19)
+	for id in ids.slice(0, 18):
 		GameState.data.progress.levels[id] = {"completed": true, "stars": 3 if id.ends_with("2") else 2, "best_score": 2400, "best_time": 61.0, "reds": 0}
 	GameState.data.collection.relics = {"w1_10": "rare"}
 	GameState.data.achievements = {"first_gem": true, "tutorial": true, "world1": true, "crusher": true}

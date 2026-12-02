@@ -676,6 +676,10 @@ func pause() -> void:
 	state = State.PAUSED
 	InputManager.clear()
 	hud.set_controls_visible(false)
+	# the level-intro banner would otherwise show through above the pause panel
+	if is_instance_valid(_banner):
+		_banner.queue_free()
+		_banner = null
 	var p := PauseMenu.new()
 	p.level = level
 	p.sim = sim
