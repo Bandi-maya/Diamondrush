@@ -76,7 +76,7 @@ Record for each run: device model, Android version, build (APK/AAB), date, teste
 | # | Check | How | Result |
 |---|---|---|---|
 | F1 | Frame rate | Settings → Graphics → Performance overlay on; busiest levels (w1_10, w2_05, w3_05): note FPS/frame time per device. `perf_log.csv` in the app's user dir; or `adb shell dumpsys gfxinfo com.ruinbound.templeofgems` | ☐ |
-| F2 | Auto quality | On the low-end device, Quality preset "Auto" steps down from Medium when frames are slow; reported preset in Settings changes | ☐ |
+| F2 | Auto quality | On the low-end device, Quality preset "Auto" (default) steps quality down after ~3 consecutive slow seconds and back up after ~20 fast ones; watch the performance overlay | ☐ |
 | F3 | Presets | Low / Medium / High, shadows, particles, render scale, 30/60 FPS cap all apply without restart | ☐ |
 | F4 | Load times | Cold start to lobby; lobby → level; world-map first open | ☐ |
 | F5 | Heat / battery | 20-minute session at 60 FPS: note battery drop and whether the device gets hot or throttles | ☐ |
